@@ -22,7 +22,7 @@ I am dedicated to writing maintainable code and creating impactful digital exper
 
 ## 📫 Connect With Me
 - LinkedIn: [https://www.linkedin.com/in/aman-koli-50684a36b/]
-- Email: your@email.com
+- Email: amankoli2882@gmail.com
 
 ⭐ Always Learning | Always Building | Always Growing
 
